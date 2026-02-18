@@ -2,7 +2,7 @@
 
 **Moodify** is a full-stack web application designed to match your current emotional state with the perfect soundtrack. No more scrolling through endless playlists—just tell Moodify how you feel, and get your top 3 curated tracks instantly.
 
-🚀 **Live Demo:** [moodify-proj.netlify.app](https://https://moodify-proj.netlify.app/)
+🚀 **Live Demo:** https://moodify-proj.netlify.app/
 
 ---
 
@@ -13,7 +13,7 @@
 - **Fast Performance:** Optimized frontend built with React for near-instant transitions.
 
 ## 🛠️ Tech Stack
-- **Frontend:** React.js
+- **Frontend:** HTML5,JavaScript(Vanilla)
 - **Backend:** Node.js & Express
 - **Styling:** CSS3 / 
 - **Deployment:** Netlify
